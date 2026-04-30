@@ -1,0 +1,254 @@
+body {
+  background-color: #fff8ec;
+}
+
+.main-icon {
+  width: 48px;
+  height: 48px;
+  background-image: linear-gradient(45deg, #ff5e00, #fc3a2e);
+}
+.title-header {
+  font-size: 13.45px;
+}
+.user-img {
+  width: 32px;
+  height: 32px;
+  border: 2px solid orange;
+}
+.icon-1:hover {
+  color: #fe520f;
+}
+header {
+  border-bottom: 1.75px solid #fdecd3;
+  background-color: white;
+}
+.food-img {
+  height: 400px;
+  border-radius: 50%;
+}
+.food-img img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+.rate-views {
+  top: 5%;
+  left: 5%;
+}
+.staticss {
+  bottom: 5%;
+  left: 5%;
+  right: 5%;
+}
+.rate-views span,
+.rate-views i {
+  font-size: 12px;
+}
+.rate-views p,
+.staticss i {
+  font-size: 15px;
+}
+.fs-13 {
+  font-size: 13px;
+}
+.bookmark-share {
+  width: 48px;
+  height: 48px;
+  background-color: #ffedd4;
+  border-radius: 11px;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+.bookmark-share:hover {
+  background-color: #ffd7a8;
+}
+.cat {
+  background-color: #dbeafe;
+  color: #2e5ce9;
+  font-size: 12px;
+}
+.level {
+  background-color: #dbfce7;
+  color: #2c9a59;
+  font-size: 12px;
+}
+.desc {
+  font-size: 14px;
+}
+.food-name h3 {
+  margin-bottom: 3px;
+}
+.alert-preparetime {
+  background-color: #fef2f2;
+  border-left: 5px solid #fb4951;
+}
+.alert-1 p {
+  color: #a4204d;
+  font-size: 14px;
+  font-weight: bold;
+}
+.alert-1 span {
+  color: red;
+  font-size: 12px;
+}
+.alert-1 {
+  line-height: 15px;
+}
+.nav-item .active {
+  border-radius: 0;
+  background-color: transparent !important;
+  color: #f5540f !important;
+  font-weight: 600;
+  border: 0 !important;
+  border-bottom: 2px solid #f5540f !important;
+}
+.nav-item .active:hover {
+  border-bottom: 2px solid #f5540f !important;
+  color: #f5540f !important;
+}
+.nav-tabs .nav-link {
+  padding: 2px;
+  padding-bottom: 6px;
+  color: #6a7282;
+  border: 0;
+  font-size: 14px;
+}
+.nav-tabs .nav-link:hover {
+  color: #575c67ff;
+}
+.nav-item {
+  padding-bottom: 10px !important;
+}
+#myTab {
+  border-color: #f0f1f3;
+}
+#home-tab-pane {
+  background-color: #fff8ec;
+}
+.nav-height {
+  height: 350px;
+  overflow-y: auto;
+}
+.element-1 p {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5540f;
+  color: white;
+  flex-shrink: 0;
+}
+#profile-tab-pane {
+  background-color: #ffffff;
+}
+.element-2 p {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ff6900;
+  color: white;
+  flex-shrink: 0;
+}
+.element-2 span {
+  font-size: 14px;
+  font-weight: 400;
+}
+.logoo {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logo-1 {
+  background-color: #ffedd4;
+  color: #f54900;
+}
+.logo-2 {
+  background-color: #dbeafe;
+  color: #155dfc;
+}
+.logo-3 {
+  background-color: #fef9c2;
+  color: #d08700;
+}
+.logo-4 {
+  background-color: #ffe2e2;
+  color: #e7000b;
+}
+.logo-5 {
+  background-color: #dbfce7;
+  color: #3dbe6d;
+}
+.logo-6 {
+  background-color: #fce7f3;
+  color: #e60076;
+}
+.element-3 {
+  background-color: #f9fafb;
+}
+.nav-tabs {
+}
+.chef-instruction {
+  font-size: 16px;
+  color: #364153;
+}
+.chef-note {
+  border-left: 4px solid #ffb900;
+  background-color: #fffbeb;
+}
+.navsandtabs {
+  padding-bottom: 45px;
+  border-bottom: 1.5px solid #ebe6e7;
+}
+.select-indexofrecipe {
+  background-image: linear-gradient(
+    to right,
+    #ff6300,
+    #ff4e18,
+    #fd4029,
+    #fc382f,
+    #fa2d35
+  );
+  transform: scale(0.9);
+  transition: all 0.3s;
+}
+.select-indexofrecipe:hover {
+  transform: scale(1);
+  background-image: linear-gradient(to right, #ff6300, #e7000b);
+}
+.section-1 > .container {
+  background-color: #fcf9e7;
+}
+@media (min-width: 992px) {
+  .food-img,
+  .meall {
+    height: 750px;
+  }
+  .food-img {
+    border-radius: 20px 0 0 20px;
+  }
+  .food-img img {
+    border-radius: 20px 0 0 20px !important;
+  }
+  .meall {
+    border-radius: 0 20px 20px 0 !important;
+  }
+  .user-img {
+    height: 40px;
+    width: 40px;
+  }
+  .icon-1 span {
+    display: none;
+  }
+}
+.icon-1 {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  column-gap: 8px;
+}
